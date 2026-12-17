@@ -12,7 +12,7 @@ const BookCover = ({ book, className = "", eager = false }) => (
         src={withPrefix(book.cover)}
         alt={`Cover of ${book.title}${book.subtitle ? `: ${book.subtitle}` : ""} by D.Y. Stone`}
         width="400"
-        height="600"
+        height="640"
         loading={eager ? "eager" : "lazy"}
         decoding="async"
       />

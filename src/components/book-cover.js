@@ -1,9 +1,10 @@
 import React from "react"
+import { withPrefix } from "gatsby"
 
 const BookCover = ({ book, className = "", eager = false }) => (
   <div className={`cover ${className}`}>
     <img
-      src={book.cover}
+      src={withPrefix(book.cover)}
       alt={`Cover of ${book.title}: ${book.subtitle} by D.Y. Stone`}
       width="400"
       height="600"

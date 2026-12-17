@@ -1,0 +1,50 @@
+# Free online preview on GitHub Pages:
+#   https://danysleemm-cell.github.io/everwise-site/
+# Rebuilt on every push to main. The preview is hidden from search engines
+# (noindex), so it never competes with www.everwisebooks.com.
+name: Preview on GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx gatsby build --prefix-paths
+        env:
+          PATH_PREFIX: /everwise-site
+          GATSBY_PREVIEW: "true"
+          GATSBY_TELEMETRY_DISABLED: "1"
+          GATSBY_FORMS_ENDPOINT: ${{ vars.GATSBY_FORMS_ENDPOINT }}
+      - name: Keep the preview out of search engines
+        run: printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

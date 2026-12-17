@@ -14,6 +14,8 @@ permissions:
 
 jobs:
   deploy:
+    # Skipped until the AWS settings are added (see aws/README.md)
+    if: vars.S3_BUCKET != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

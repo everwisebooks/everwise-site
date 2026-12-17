@@ -25,6 +25,8 @@ module.exports = {
     // Endpoint that receives newsletter + contact submissions (see aws/README.md).
     // Set GATSBY_FORMS_ENDPOINT at build time; empty = forms fall back to email.
   },
+  // Only used for the GitHub Pages preview (built with --prefix-paths)
+  pathPrefix: process.env.PATH_PREFIX || "",
   trailingSlash: "always",
   plugins: [
     {

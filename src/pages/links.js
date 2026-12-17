@@ -1,5 +1,5 @@
 import React from "react"
-import { Link } from "gatsby"
+import { Link, withPrefix } from "gatsby"
 import Seo from "../components/seo"
 import { LogoMark } from "../components/logo"
 import SocialLinks from "../components/social-links"
@@ -22,7 +22,7 @@ const LinksPage = () => {
         <div className="link-stack">
           {available.map((b) => (
             <a key={b.slug} className="link-btn" href={b.amazonUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackAmazonClick(b.slug, "links-page")}>
-              <img src={b.cover} alt="" width="40" height="60" />
+              <img src={withPrefix(b.cover)} alt="" width="40" height="60" />
               <span>Get “{b.title}” on Amazon<small>{b.subtitle}</small></span>
             </a>
           ))}

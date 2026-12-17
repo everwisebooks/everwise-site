@@ -1,5 +1,5 @@
 import React from "react"
-import { graphql, Link } from "gatsby"
+import { graphql, Link, withPrefix } from "gatsby"
 import Layout from "../components/layout"
 import Seo from "../components/seo"
 import PageHero from "../components/page-hero"
@@ -23,7 +23,7 @@ const AboutPage = ({ data }) => {
         <div className="container about-grid">
           <div className="headshot">
             <img
-              src={bio.frontmatter.photo || "/images/author-placeholder.svg"}
+              src={withPrefix(bio.frontmatter.photo || "/images/author-placeholder.svg")}
               alt="Portrait of author D.Y. Stone"
               width="600"
               height="720"

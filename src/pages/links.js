@@ -30,7 +30,6 @@ const LinksPage = () => {
             <span>About the book<small>Description, formats &amp; more</small></span>
           </Link>
           <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom every week</small></span></Link>
-          <Link className="link-btn" to="/contact/"><span>Contact D.Y. Stone<small>Questions, media &amp; collaborations</small></span></Link>
         </div>
         <div style={{ textAlign: "left", background: "rgba(255,255,255,.06)", padding: 20, borderRadius: 14 }}>
           <strong style={{ color: "#fff" }}>Join the EverWise Letter</strong>

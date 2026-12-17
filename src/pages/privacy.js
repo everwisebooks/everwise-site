@@ -14,7 +14,7 @@ const PrivacyPage = () => {
           <p><em>Last updated: December 2026</em></p>
           <p>This policy explains what information www.everwisebooks.com collects and how it is used.</p>
           <h2>Information you give us</h2>
-          <p>When you join the newsletter we collect your email address and, if you provide it, your first name. When you use the contact form we collect your name, email address and message. We use this information only to send the newsletter you asked for and to reply to you.</p>
+          <p>When you join the newsletter we collect your email address and, if you provide it, your first name. We use this information only to send the newsletter you asked for.</p>
           <h2>How it is stored</h2>
           <p>Submissions are stored securely with Amazon Web Services (AWS). We never sell or rent your information.</p>
           <h2>Unsubscribing and deletion</h2>

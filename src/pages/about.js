@@ -23,10 +23,10 @@ const AboutPage = ({ data }) => {
         <div className="container about-grid">
           <div className="headshot">
             <img
-              src={withPrefix(bio.frontmatter.photo || "/images/author-placeholder.svg")}
-              alt="Portrait of author D.Y. Stone"
-              width="600"
-              height="720"
+              src={withPrefix(bio.frontmatter.photo || "/images/everwise-logo.jpg")}
+              alt="EverWise logo"
+              width="800"
+              height="800"
             />
           </div>
           <div>
@@ -42,8 +42,7 @@ const AboutPage = ({ data }) => {
           <h2 id="story-title">{story.frontmatter.title}</h2>
           <div className="prose" dangerouslySetInnerHTML={{ __html: story.html }} />
           <div className="btn-row" style={{ marginTop: 28 }}>
-            <Link className="btn btn--gold" to="/books/">Explore the series</Link>
-            <Link className="btn btn--outline" to="/contact/">Invite D.Y. to speak</Link>
+            <Link className="btn btn--gold" to="/books/">Explore the books</Link>
           </div>
         </div>
       </section>

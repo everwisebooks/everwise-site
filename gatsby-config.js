@@ -18,9 +18,10 @@ module.exports = {
     amazonAuthorUrl: "https://www.amazon.com/dp/B0HWH7NW3M",
     social: {
       instagram: "https://www.instagram.com/everwisebooks",
-      facebook: "https://www.facebook.com/everwisebooks",
-      x: "https://x.com/everwisebooks",
-      goodreads: "https://www.goodreads.com/search?q=D.Y.+Stone",
+      // Leave empty to hide the icon. Add a full link (https://...) to show it.
+      facebook: "",
+      x: "",
+      goodreads: "",
     },
     // Endpoint that receives newsletter + contact submissions (see aws/README.md).
     // Set GATSBY_FORMS_ENDPOINT at build time; empty = forms fall back to email.

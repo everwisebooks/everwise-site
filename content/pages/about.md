@@ -1,13 +1,13 @@
 ---
 title: "About D.Y. Stone"
-photo: "/images/author-placeholder.svg"
+photo: "/images/everwise-logo.jpg"
 description: "Author bio for D.Y. Stone"
 ---
 
 <!--
   EDIT ME: Replace the paragraphs below with your own story.
-  To add your professional headshot: save it as static/images/author-headshot.jpg
-  (portrait, about 600 x 720 px) and change "photo" above to "/images/author-headshot.jpg".
+  The picture beside the bio is the EverWise logo. To use a different image, put it
+  in static/images/ and change "photo" above to its path, e.g. "/images/my-photo.jpg".
 -->
 
 ## Wisdom is only useful if you can use it

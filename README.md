@@ -14,7 +14,6 @@ hosted on **AWS** (S3 + CloudFront, with Lambda/DynamoDB/SES for forms).
 | Book detail | `/books/<slug>/` | Per-book SEO page (Book schema), highlights, related posts |
 | Blog | `/blog/` | Posts, category filters, search, sidebar (search, popular posts, topics, newsletter) |
 | Blog topic | `/blog/category/<topic>/` | Posts by problem area |
-| Contact | `/contact/` | Contact form with topic picker, email, socials, FAQ |
 | Links | `/links/` | **Instagram link-in-bio page:** put `www.everwisebooks.com/links/` in your bio |
 | Privacy | `/privacy/` | Privacy policy for newsletter/contact data |
 

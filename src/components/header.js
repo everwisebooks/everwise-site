@@ -9,7 +9,6 @@ const links = [
   { to: "/about/", label: "About" },
   { to: "/books/", label: "Books" },
   { to: "/blog/", label: "Blog" },
-  { to: "/contact/", label: "Contact" },
 ]
 
 const Header = () => {

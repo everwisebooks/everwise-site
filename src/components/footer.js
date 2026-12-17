@@ -25,7 +25,6 @@ const Footer = () => {
               <li><Link to="/books/">The Book</Link></li>
               <li><Link to="/about/">About the Author</Link></li>
               <li><Link to="/blog/">Blog</Link></li>
-              <li><Link to="/contact/">Contact</Link></li>
               <li><Link to="/links/">Instagram Links</Link></li>
             </ul>
           </div>
@@ -41,7 +40,6 @@ const Footer = () => {
             <h4>Get in Touch</h4>
             <ul>
               <li><a href={`mailto:${contactEmail}`}>{contactEmail}</a></li>
-              <li><Link to="/contact/">Speaking &amp; collaborations</Link></li>
               <li><Link to="/#newsletter">Join the newsletter</Link></li>
             </ul>
           </div>

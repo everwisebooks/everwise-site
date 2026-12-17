@@ -34,7 +34,8 @@ jobs:
           GATSBY_TELEMETRY_DISABLED: "1"
           GATSBY_FORMS_ENDPOINT: ${{ vars.GATSBY_FORMS_ENDPOINT }}
       - name: Keep the preview out of search engines
-        run: printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

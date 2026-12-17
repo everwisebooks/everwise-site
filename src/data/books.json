@@ -28,5 +28,28 @@
       "Paperback"
     ],
     "featured": true
+  },
+  {
+    "slug": "phones-out-peace-in",
+    "number": 2,
+    "status": "available",
+    "asin": "B0HWKL7N2T",
+    "paperbackAsin": "B0HWKS3C8P",
+    "title": "Phones Out, Peace In",
+    "subtitle": "A 21-Day Plan for Parents of Teens to Move Phones Out of the Bedroom, Sleep Better, and Stop the Nightly Arguments",
+    "tagline": "",
+    "focus": "Parenting Teens & Screens",
+    "short": "A 21-day plan for parents of teens to move phones out of the bedroom, help everyone sleep better, and stop the nightly arguments.",
+    "description": "Every night it's the same fight: the phone goes to bed with your teen, and the arguments, the late-night scrolling and the tired mornings follow.\n\nPhones Out, Peace In gives parents a 21-day plan to move phones out of the bedroom, help the whole family sleep better, and stop the nightly arguments.",
+    "highlights": [],
+    "idealFor": "Parents of teens who are tired of nightly battles over phones at bedtime.",
+    "amazonUrl": "https://www.amazon.com/dp/B0HWKL7N2T",
+    "paperbackUrl": "https://www.amazon.com/dp/B0HWKS3C8P",
+    "cover": "/covers/phones-out-peace-in.jpg",
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
+    "featured": true
   }
 ]

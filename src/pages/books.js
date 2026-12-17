@@ -5,6 +5,7 @@ import Seo from "../components/seo"
 import PageHero from "../components/page-hero"
 import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
+import PaperbackButton from "../components/paperback-button"
 import { useBooks } from "../hooks/use-books"
 
 const BooksPage = () => {
@@ -35,7 +36,8 @@ const BooksPage = () => {
                 )}
                 {b.idealFor && <div className="ideal-for"><strong>Perfect for:</strong> {b.idealFor}</div>}
                 <div className="btn-row">
-                  <AmazonButton book={b} location="books-page" />
+                  <AmazonButton book={b} label={b.paperbackUrl ? "Kindle on Amazon" : undefined} location="books-page" />
+                  <PaperbackButton book={b} location="books-page" />
                   <Link className="btn btn--outline" to={`/books/${b.slug}/`}>Book details</Link>
                 </div>
                 {b.formats?.length > 0 && <div className="formats">Available in {b.formats.join(" & ")}</div>}
@@ -52,8 +54,8 @@ export default BooksPage
 
 export const Head = () => (
   <Seo
-    title="The Book"
+    title="The Books"
     pathname="/books/"
-    description="The EverWise book by D.Y. Stone: practical strategies and timeless wisdom for life's challenges. Buy on Amazon in Kindle or paperback."
+    description="The EverWise books by D.Y. Stone: practical strategies and timeless wisdom for life's challenges. Buy on Amazon in Kindle or paperback."
   />
 )

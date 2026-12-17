@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react"
 import { Link } from "gatsby"
 import Logo from "./logo"
 import { IconMenu, IconClose } from "./icons"
-import { useSiteMetadata } from "../hooks/use-site-metadata"
+import ShopButton from "./shop-button"
 
 const links = [
   { to: "/", label: "Home" },
@@ -13,7 +13,6 @@ const links = [
 
 const Header = () => {
   const [open, setOpen] = useState(false)
-  const { amazonAuthorUrl } = useSiteMetadata()
 
   useEffect(() => {
     const onKey = (e) => e.key === "Escape" && setOpen(false)
@@ -47,9 +46,7 @@ const Header = () => {
               {l.label}
             </Link>
           ))}
-          <a className="btn btn--gold btn--sm nav__cta" href={amazonAuthorUrl} target="_blank" rel="noopener noreferrer">
-            Get the Book
-          </a>
+          <ShopButton className="btn btn--gold btn--sm nav__cta" location="header" oneLabel="Get the Book" manyLabel="Get the Books" />
         </nav>
       </div>
     </header>

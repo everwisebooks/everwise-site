@@ -4,6 +4,7 @@ import Layout from "../components/layout"
 import Seo from "../components/seo"
 import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
+import PaperbackButton from "../components/paperback-button"
 import BookCard from "../components/book-card"
 import PostCard from "../components/post-card"
 
@@ -25,7 +26,8 @@ const BookTemplate = ({ data }) => {
               {book.tagline && <p className="lead" style={{ color: "var(--navy)", fontWeight: 500 }}>{book.tagline}</p>}
               {(book.description || "").split("\n\n").map((para) => <p key={para}>{para}</p>)}
               <div className="btn-row" style={{ margin: "26px 0" }}>
-                <AmazonButton book={book} label="Buy now on Amazon" location="book-page-top" />
+                <AmazonButton book={book} label={book.paperbackUrl ? "Kindle on Amazon" : "Buy now on Amazon"} location="book-page-top" />
+                <PaperbackButton book={book} location="book-page-top" />
               </div>
               {book.formats?.length > 0 && <div className="formats">Available in {book.formats.join(" & ")}</div>}
             </div>
@@ -71,7 +73,7 @@ const BookTemplate = ({ data }) => {
 export const query = graphql`
   query BookPage($slug: String!) {
     book: booksJson(slug: { eq: $slug }) {
-      slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl cover formats
+      slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl paperbackUrl cover formats
     }
     others: allBooksJson(filter: { slug: { ne: $slug }, status: { eq: "available" } }, sort: { number: ASC }) {
       nodes { slug number title subtitle focus short amazonUrl cover }

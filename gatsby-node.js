@@ -19,6 +19,8 @@ exports.createSchemaCustomization = ({ actions }) => {
       highlights: [String]
       idealFor: String
       amazonUrl: String
+      paperbackUrl: String
+      paperbackAsin: String
       cover: String
       formats: [String]
       expected: String

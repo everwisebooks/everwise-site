@@ -1,19 +1,14 @@
-import { graphql, useStaticQuery } from "gatsby"
+import books from "../data/books.json"
 
-export const useBooks = () => {
-  const data = useStaticQuery(graphql`
-    query AllBooks {
-      allBooksJson(sort: { number: ASC }) {
-        nodes {
-          slug asin number status title subtitle tagline focus short description
-          highlights idealFor amazonUrl cover formats expected featured
-        }
-      }
-    }
-  `)
-  const all = data.allBooksJson.nodes
-  return {
-    all,
-    available: all.filter((b) => b.status === "available"),
-  }
-}
+/**
+ * Book data, bundled straight into the site's code from src/data/books.json.
+ * (Not a Gatsby static query: on hosts that cache data files, such as the
+ * GitHub Pages preview, a changed static query could leave visitors who had
+ * the old version open with a blank page until their cache expired.)
+ */
+const all = [...books].sort((a, b) => a.number - b.number)
+
+export const useBooks = () => ({
+  all,
+  available: all.filter((b) => b.status === "available"),
+})

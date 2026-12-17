@@ -1,0 +1,33 @@
+# Builds and deploys the site to AWS on every push to main.
+# Repository settings > Secrets and variables > Actions:
+#   Secrets:   AWS_ROLE_ARN (IAM role trusted for GitHub OIDC; see aws/README.md)
+#   Variables: S3_BUCKET, CLOUDFRONT_DISTRIBUTION_ID, GATSBY_FORMS_ENDPOINT
+name: Deploy to AWS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+      - run: bash scripts/deploy.sh
+        env:
+          S3_BUCKET: ${{ vars.S3_BUCKET }}
+          CLOUDFRONT_DISTRIBUTION_ID: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
+          GATSBY_FORMS_ENDPOINT: ${{ vars.GATSBY_FORMS_ENDPOINT }}

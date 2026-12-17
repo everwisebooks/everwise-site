@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample-1",
+    "sample": true,
+    "quote": "SAMPLE: Replace with a real reader review. Example: the decision worksheet in Book One helped me finally make a career change I'd been putting off for two years.",
+    "name": "Reader name",
+    "detail": "Verified Amazon review",
+    "book": "Clear Mind, Clear Path",
+    "rating": 5
+  },
+  {
+    "id": "sample-2",
+    "sample": true,
+    "quote": "SAMPLE: Replace with a real reader review. Example: Rise Again found me at the right moment. Short, practical chapters I could read even on hard days.",
+    "name": "Reader name",
+    "detail": "Instagram follower",
+    "book": "Rise Again",
+    "rating": 5
+  },
+  {
+    "id": "sample-3",
+    "sample": true,
+    "quote": "SAMPLE: Replace with a real reader review. Example: the boundary scripts in The Steady Heart changed how my family and I talk to each other.",
+    "name": "Reader name",
+    "detail": "Goodreads review",
+    "book": "The Steady Heart",
+    "rating": 5
+  }
+]

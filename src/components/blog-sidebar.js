@@ -62,7 +62,7 @@ const BlogSidebar = ({ initialQuery = "" }) => {
       </div>
       {featured && (
         <div className="widget" style={{ textAlign: "center" }}>
-          <h3>Start with Book One</h3>
+          <h3>The book</h3>
           <div style={{ maxWidth: 150, margin: "0 auto 16px" }}><BookCover book={featured} /></div>
           <p style={{ fontSize: ".93rem" }}><strong>{featured.title}</strong><br />{featured.subtitle}</p>
           <AmazonButton book={featured} size="sm" location="blog-sidebar" block />

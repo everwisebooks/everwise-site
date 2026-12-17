@@ -22,7 +22,7 @@ const Footer = () => {
           <div>
             <h4>Explore</h4>
             <ul>
-              <li><Link to="/books/">All Books</Link></li>
+              <li><Link to="/books/">The Book</Link></li>
               <li><Link to="/about/">About the Author</Link></li>
               <li><Link to="/blog/">Blog</Link></li>
               <li><Link to="/contact/">Contact</Link></li>
@@ -30,7 +30,7 @@ const Footer = () => {
             </ul>
           </div>
           <div>
-            <h4>The Series</h4>
+            <h4>The Book</h4>
             <ul>
               {available.map((b) => (
                 <li key={b.slug}><Link to={`/books/${b.slug}/`}>{b.title}</Link></li>

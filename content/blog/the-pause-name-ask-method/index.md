@@ -5,7 +5,7 @@ category: "Relationships"
 tags: ["conflict", "communication", "emotions"]
 excerpt: "When a conversation starts to boil over, three small moves can bring the temperature down and keep you connected."
 popular: false
-relatedBook: "the-steady-heart"
+relatedBook: "the-book"
 ---
 
 Every relationship has moments when a conversation gets hot. Voices rise, old issues surface, and suddenly you're arguing about something else entirely.

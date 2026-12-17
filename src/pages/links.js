@@ -27,7 +27,7 @@ const LinksPage = () => {
             </a>
           ))}
           <Link className="link-btn link-btn--gold" to="/books/">
-            <span>Explore the whole series<small>Descriptions, upcoming titles &amp; more</small></span>
+            <span>About the book<small>Description, formats &amp; more</small></span>
           </Link>
           <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom every week</small></span></Link>
           <Link className="link-btn" to="/contact/"><span>Contact D.Y. Stone<small>Questions, media &amp; collaborations</small></span></Link>
@@ -44,5 +44,5 @@ const LinksPage = () => {
 export default LinksPage
 
 export const Head = () => (
-  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise books by D.Y. Stone on Amazon, the blog and the newsletter." />
+  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise book by D.Y. Stone on Amazon, the blog and the newsletter." />
 )

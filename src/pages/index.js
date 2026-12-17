@@ -6,7 +6,7 @@ import BookCover from "../components/book-cover"
 import BookCard from "../components/book-card"
 import Testimonials from "../components/testimonials"
 import NewsletterSection from "../components/newsletter-section"
-import BookFinder from "../components/book-finder"
+import AmazonButton from "../components/amazon-button"
 import PostCard from "../components/post-card"
 import CtaBand from "../components/cta-band"
 import { useBooks } from "../hooks/use-books"
@@ -20,15 +20,15 @@ const IndexPage = ({ data }) => {
       <section className="hero">
         <div className="container hero__grid">
           <div>
-            <span className="eyebrow">The EverWise Series by D.Y. Stone</span>
+            <span className="eyebrow">EverWise by D.Y. Stone</span>
             <h1>Practical wisdom for life's <em>hardest</em> moments.</h1>
             <p className="hero__lead">
               EverWise turns timeless wisdom into clear, step-by-step strategies you can use today,
               whether you're facing a tough decision, a painful setback, or a difficult conversation.
             </p>
             <div className="btn-row">
-              <Link className="btn btn--gold" to="/books/">Explore the Books</Link>
-              <a className="btn btn--outline" href="#finder">Which book is for me?</a>
+              <Link className="btn btn--gold" to="/books/">Explore the Book</Link>
+              {featured[0] && <AmazonButton book={featured[0]} variant="outline" location="home-hero" />}
             </div>
             <div className="hero__trust">
               <span><IconCheck /> Short, practical chapters</span>
@@ -72,20 +72,15 @@ const IndexPage = ({ data }) => {
       <section className="section section--white" aria-labelledby="books-title">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">The Books</span>
-            <h2 id="books-title">Meet the EverWise series</h2>
-            <p>Each book tackles one of life's big challenges, and each one stands on its own. Start wherever you need it most.</p>
+            <span className="eyebrow">The Book</span>
+            <h2 id="books-title">Now available on Amazon</h2>
+            <p>Available in Kindle and paperback.</p>
           </div>
           <div className="book-grid">
             {featured.map((b) => <BookCard key={b.slug} book={b} />)}
           </div>
-          <p className="center" style={{ marginTop: 36 }}>
-            <Link className="btn btn--outline" to="/books/">See all books &amp; what's coming next</Link>
-          </p>
         </div>
       </section>
-
-      <div id="finder"><BookFinder /></div>
 
       <Testimonials />
 
@@ -134,7 +129,7 @@ export default IndexPage
 export const Head = () => (
   <Seo
     pathname="/"
-    description="EverWise by D.Y. Stone: a book series of practical problem-solving strategies and timeless wisdom for decisions, setbacks, relationships and more. Available on Amazon."
+    description="EverWise by D.Y. Stone: practical problem-solving strategies and timeless wisdom for life's challenges. Available on Amazon in Kindle and paperback."
     jsonLd={{
       "@context": "https://schema.org",
       "@type": "BookSeries",

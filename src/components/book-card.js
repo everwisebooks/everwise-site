@@ -8,7 +8,7 @@ const BookCard = ({ book }) => (
     <Link to={`/books/${book.slug}/`} tabIndex={-1} aria-hidden="true">
       <BookCover book={book} />
     </Link>
-    <span className="book-card__num">Book {book.number} · {book.focus}</span>
+    {book.focus && <span className="book-card__num">{book.focus}</span>}
     <h3><Link to={`/books/${book.slug}/`}>{book.title}</Link></h3>
     <div className="book-card__sub">{book.subtitle}</div>
     <p>{book.short}</p>

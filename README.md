@@ -10,7 +10,7 @@ hosted on **AWS** (S3 + CloudFront, with Lambda/DynamoDB/SES for forms).
 |---|---|---|
 | Home | `/` | Hero + CTA, why EverWise, featured books, "Which book is for me?" finder, reader reviews, newsletter, latest posts |
 | About | `/about/` | Author bio + headshot, story & mission behind the series |
-| Books | `/books/` | Full listings with Amazon buttons, upcoming titles |
+| Books | `/books/` | Book listing with Amazon buttons |
 | Book detail | `/books/<slug>/` | Per-book SEO page (Book schema), highlights, related posts |
 | Blog | `/blog/` | Posts, category filters, search, sidebar (search, popular posts, topics, newsletter) |
 | Blog topic | `/blog/category/<topic>/` | Posts by problem area |
@@ -55,7 +55,7 @@ www.everwisebooks.com, follow the AWS steps below.
 
 | What | Where |
 |---|---|
-| Books (titles, descriptions, highlights, **Amazon links**, upcoming titles) | `src/data/books.json` |
+| Books (title, description, highlights, **Amazon link**, cover) | `src/data/books.json` |
 | Reader reviews | `src/data/testimonials.json` |
 | Author bio and headshot | `content/pages/about.md` |
 | Story & mission | `content/pages/story.md` |
@@ -65,12 +65,11 @@ www.everwisebooks.com, follow the AWS steps below.
 
 ### Before launch: replace placeholders
 
-- [ ] **Book titles, descriptions and covers.** The three books and two
-      upcoming titles are *sample content*. Put your real details in
-      `src/data/books.json` and your cover images in `static/covers/`.
-- [ ] **Amazon links.** Each `amazonUrl` is currently an Amazon *search* link.
-      Replace it with the book's real link, e.g. `https://www.amazon.com/dp/B0XXXXXXX`.
-      Also set `amazonAuthorUrl` in `gatsby-config.js` to your Amazon author page.
+- [ ] **Book cover.** Until a cover image is set, the site draws a simple
+      text cover from the title. To use the real cover, put the image in
+      `static/covers/` and set `"cover": "/covers/<file>"` in `src/data/books.json`.
+- [ ] **Amazon author page (optional).** `amazonAuthorUrl` in `gatsby-config.js`
+      points to the book's Amazon page; switch it to your author page if you have one.
 - [ ] **Reader reviews.** The entries in `testimonials.json` are marked
       `"sample": true`. Samples show only in development and are **left out of
       the live site**, so the reviews section appears once you add real reviews

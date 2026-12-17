@@ -20,10 +20,10 @@ const BookTemplate = ({ data }) => {
           <article className="book-row" style={{ paddingTop: 0, borderBottom: 0 }}>
             <BookCover book={book} eager />
             <div>
-              <span className="eyebrow">EverWise · Book {book.number} · {book.focus}</span>
+              <span className="eyebrow">EverWise{book.focus ? ` · ${book.focus}` : ""}</span>
               <h1>{book.title}</h1>
               <div className="book-row__sub">{book.subtitle}</div>
-              <p className="lead" style={{ color: "var(--navy)", fontWeight: 500 }}>{book.tagline}</p>
+              {book.tagline && <p className="lead" style={{ color: "var(--navy)", fontWeight: 500 }}>{book.tagline}</p>}
               <p>{book.description}</p>
               <div className="btn-row" style={{ margin: "26px 0" }}>
                 <AmazonButton book={book} label="Buy now on Amazon" location="book-page-top" />
@@ -34,16 +34,18 @@ const BookTemplate = ({ data }) => {
         </div>
       </section>
 
-      <section className="section section--white">
-        <div className="container narrow">
-          <h2>What you'll learn</h2>
-          <ul className="check-list" style={{ fontSize: "1.08rem" }}>
-            {book.highlights.map((h) => <li key={h}>{h}</li>)}
-          </ul>
-          {book.idealFor && <div className="ideal-for"><strong>Perfect for:</strong> {book.idealFor}</div>}
-          <AmazonButton book={book} label="Get your copy on Amazon" location="book-page-bottom" />
-        </div>
-      </section>
+      {book.highlights?.length > 0 && (
+        <section className="section section--white">
+          <div className="container narrow">
+            <h2>What you'll learn</h2>
+            <ul className="check-list" style={{ fontSize: "1.08rem" }}>
+              {book.highlights.map((h) => <li key={h}>{h}</li>)}
+            </ul>
+            {book.idealFor && <div className="ideal-for"><strong>Perfect for:</strong> {book.idealFor}</div>}
+            <AmazonButton book={book} label="Get your copy on Amazon" location="book-page-bottom" />
+          </div>
+        </section>
+      )}
 
       {posts.nodes.length > 0 && (
         <section className="section">
@@ -71,7 +73,7 @@ const BookTemplate = ({ data }) => {
 export const query = graphql`
   query BookPage($slug: String!) {
     book: booksJson(slug: { eq: $slug }) {
-      slug number title subtitle tagline focus short description highlights idealFor amazonUrl cover formats
+      slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl cover formats
     }
     others: allBooksJson(filter: { slug: { ne: $slug }, status: { eq: "available" } }, sort: { number: ASC }) {
       nodes { slug number title subtitle focus short amazonUrl cover }
@@ -95,9 +97,9 @@ export const Head = ({ data }) => {
   const b = data.book
   return (
     <Seo
-      title={`${b.title}: ${b.subtitle}`}
+      title={b.subtitle ? `${b.title}: ${b.subtitle}` : b.title}
       pathname={`/books/${b.slug}/`}
-      description={`${b.short} Book ${b.number} of the EverWise series by D.Y. Stone. Available on Amazon.`}
+      description={`${b.short} By D.Y. Stone. Available on Amazon in ${(b.formats || []).join(" and ")}.`}
       type="book"
       jsonLd={{
         "@context": "https://schema.org",
@@ -106,9 +108,7 @@ export const Head = ({ data }) => {
         alternativeHeadline: b.subtitle,
         author: { "@type": "Person", name: "D.Y. Stone" },
         description: b.description,
-        image: `https://www.everwisebooks.com${b.cover}`,
-        isPartOf: { "@type": "BookSeries", name: "EverWise" },
-        position: b.number,
+        image: b.cover ? `https://www.everwisebooks.com${b.cover}` : undefined,
         bookFormat: (b.formats || []).map((f) => (f === "Kindle" ? "https://schema.org/EBook" : "https://schema.org/Paperback")),
         url: `https://www.everwisebooks.com/books/${b.slug}/`,
         offers: b.amazonUrl ? { "@type": "Offer", url: b.amazonUrl, availability: "https://schema.org/InStock" } : undefined,

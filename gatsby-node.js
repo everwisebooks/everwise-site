@@ -7,6 +7,7 @@ exports.createSchemaCustomization = ({ actions }) => {
   actions.createTypes(`
     type BooksJson implements Node {
       slug: String!
+      asin: String
       number: Int!
       status: String!
       title: String!

@@ -15,7 +15,7 @@ module.exports = {
     siteUrl,
     image: "/images/og-image.png",
     contactEmail: "hello@everwisebooks.com",
-    amazonAuthorUrl: "https://www.amazon.com/s?k=EverWise+D.Y.+Stone",
+    amazonAuthorUrl: "https://www.amazon.com/dp/B0HWH7NW3M",
     social: {
       instagram: "https://www.instagram.com/everwisebooks",
       facebook: "https://www.facebook.com/everwisebooks",

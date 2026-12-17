@@ -5,7 +5,7 @@ export const useBooks = () => {
     query AllBooks {
       allBooksJson(sort: { number: ASC }) {
         nodes {
-          slug number status title subtitle tagline focus short description
+          slug asin number status title subtitle tagline focus short description
           highlights idealFor amazonUrl cover formats expected featured
         }
       }
@@ -15,6 +15,5 @@ export const useBooks = () => {
   return {
     all,
     available: all.filter((b) => b.status === "available"),
-    upcoming: all.filter((b) => b.status === "upcoming"),
   }
 }

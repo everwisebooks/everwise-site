@@ -5,7 +5,7 @@ category: "Relationships"
 tags: ["boundaries", "communication", "family"]
 excerpt: "A boundary isn't a wall. It's a clear, kind statement of what you will and won't do. Here are simple words to get you started."
 popular: true
-relatedBook: "the-steady-heart"
+relatedBook: "the-book"
 ---
 
 Many of us avoid boundaries because we're afraid they'll sound harsh. But a well-set boundary is actually an act of kindness, for you and for the relationship.

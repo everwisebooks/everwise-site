@@ -49,7 +49,7 @@ const Header = () => {
             </Link>
           ))}
           <a className="btn btn--gold btn--sm nav__cta" href={amazonAuthorUrl} target="_blank" rel="noopener noreferrer">
-            Get the Books
+            Get the Book
           </a>
         </nav>
       </div>

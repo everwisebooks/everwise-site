@@ -29,7 +29,7 @@ web manifest, accessible markup (skip link, labels, focus states).
 
 1. Install **Node.js** (the LTS version) from [nodejs.org](https://nodejs.org), if you haven't already.
 2. Download this project: on GitHub click the green **Code** button, then **Download ZIP**, and unzip it
-   (or `git clone https://github.com/danysleemm-cell/everwise-site.git`).
+   (or clone it with Git).
 3. Double-click the launcher:
    - **Windows:** `Start EverWise Site.bat`
    - **Mac:** `Start EverWise Site (Mac).command` (if macOS blocks it, right-click it, choose **Open**, then **Open** again)

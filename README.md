@@ -23,15 +23,33 @@ Extras: sticky "Shop on Amazon" bar on phones, Amazon-click event tracking
 JSON-LD structured data (Book, BookSeries, Person, BlogPosting, FAQ),
 web manifest, accessible markup (skip link, labels, focus states).
 
-## Run it locally
+## Run it on your computer
+
+### Easiest: double-click (same as Ebook Studio)
+
+1. Install **Node.js** (the LTS version) from [nodejs.org](https://nodejs.org), if you haven't already.
+2. Download this project: on GitHub click the green **Code** button, then **Download ZIP**, and unzip it
+   (or `git clone https://github.com/danysleemm-cell/everwise-site.git`).
+3. Double-click the launcher:
+   - **Windows:** `Start EverWise Site.bat`
+   - **Mac:** `Start EverWise Site (Mac).command` (if macOS blocks it, right-click it, choose **Open**, then **Open** again)
+
+The first time, it installs everything automatically (a few minutes). Then the site opens in your
+browser at **http://localhost:8000**. Edits you save to books, blog posts or pages show up right away.
+A black window stays open while the site runs. Close it to stop the site.
+
+### Or with the terminal
 
 ```bash
 npm install
 npm run develop      # http://localhost:8000  (GraphQL explorer: /___graphql)
-npm run build && npm run serve   # production preview at http://localhost:9000
+npm run build && npm run serve   # final production version at http://localhost:9000
 ```
 
 Requires Node 18+.
+
+**Note:** running on your computer is a preview only you can see. To put the site on the internet at
+www.everwisebooks.com, follow the AWS steps below.
 
 ## Editing content (no coding needed)
 

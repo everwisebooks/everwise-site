@@ -5,7 +5,7 @@ category: "Resilience"
 tags: ["failure", "mindset", "reframing"]
 excerpt: "The story you tell yourself after a failure shapes what happens next. Here's how to rewrite it without pretending it didn't hurt."
 popular: false
-relatedBook: "the-book"
+relatedBook: "the-30-day-distance-plan"
 ---
 
 After a failure, our minds rush to write a story. Too often, it's a harsh one: *I always mess things up. I'm not cut out for this.*

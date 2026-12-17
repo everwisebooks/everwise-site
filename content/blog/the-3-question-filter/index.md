@@ -5,7 +5,7 @@ category: "Decisions"
 tags: ["decision making", "clarity", "stress"]
 excerpt: "Big decisions feel heavy because they're tangled. Three simple questions can cut almost any choice down to a size you can handle."
 popular: true
-relatedBook: "the-book"
+relatedBook: "the-30-day-distance-plan"
 ---
 
 Most hard decisions aren't hard because we lack information. They're hard because everything is tangled together: the facts, the fears, other people's opinions, and the story we tell ourselves about what the choice *means*.
@@ -28,4 +28,4 @@ You rarely need to decide everything today. What's one step that moves you forwa
 
 Pick one decision you've been avoiding. Take five minutes and answer the three questions on paper. You may be surprised how much lighter it feels.
 
-*Want to go deeper? [Read the EverWise book](/books/the-book/), available on [Amazon](https://www.amazon.com/dp/B0HWH7NW3M) in Kindle and paperback.*
+*Want to go deeper? [Read *The 30-Day Distance Plan*](/books/the-30-day-distance-plan/), available on [Amazon](https://www.amazon.com/dp/B0HWH7NW3M) in Kindle and paperback.*

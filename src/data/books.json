@@ -1,20 +1,32 @@
 [
   {
-    "slug": "the-book",
+    "slug": "the-30-day-distance-plan",
     "number": 1,
     "status": "available",
     "asin": "B0HWH7NW3M",
-    "title": "[TITLE NEEDED]",
-    "subtitle": "[SUBTITLE NEEDED]",
-    "tagline": "",
-    "focus": "",
-    "short": "[DESCRIPTION NEEDED]",
-    "description": "[DESCRIPTION NEEDED]",
-    "highlights": [],
-    "idealFor": "",
+    "title": "The 30-Day Distance Plan",
+    "subtitle": "How to Organize Care, Doctors, and Legal Papers for a Mom or Dad With Dementia When You Live Hours Away",
+    "tagline": "The phone rings late at night. Your mom was found wandering. You're hours away, and you don't know what to do first.",
+    "focus": "Long-Distance Dementia Care",
+    "short": "A clear week-by-week path, with scripts for the hard calls, for the adult child who lives far from a parent with dementia.",
+    "description": "If your parent was just diagnosed with dementia, you're probably carrying guilt, worry, and a long list of things you can't see from where you live. Mom says she's fine on the phone. Is she? Who can talk to the doctor? Which papers need signing before it's too late?\n\nThe 30-Day Distance Plan is written just for the adult child who lives far away. It gives you a clear week-by-week path, with scripts for the hard calls.\n\nWritten for the US system, with checklists, trackers, and a one-page action plan. No fluff. It's a short read. Finish it in one evening and start today with the Quick Start's five actions.",
+    "highlights": [
+      "Spot what's really happening beyond what your parent says on the phone",
+      "Understand the five key legal papers to sign now, and how to work with an elder law attorney",
+      "Get HIPAA and portal access and build a Medical Master Sheet",
+      "Build a local team of eyes and hands, with an emergency protocol",
+      "Take over money in stages while protecting your parent's dignity and blocking scams",
+      "Set up a remote check-in system with a weekly log",
+      "Split the work with siblings using a written Family Care Agreement",
+      "Set clear triggers for when it's time for more care"
+    ],
+    "idealFor": "The adult child who lives hours away from a mom or dad who was just diagnosed with dementia.",
     "amazonUrl": "https://www.amazon.com/dp/B0HWH7NW3M",
     "cover": "",
-    "formats": ["Kindle", "Paperback"],
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
     "featured": true
   }
 ]

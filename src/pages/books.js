@@ -25,7 +25,7 @@ const BooksPage = () => {
                 {b.focus && <span className="eyebrow">{b.focus}</span>}
                 <h2><Link to={`/books/${b.slug}/`} style={{ color: "inherit", textDecoration: "none" }}>{b.title}</Link></h2>
                 <div className="book-row__sub">{b.subtitle}</div>
-                <p>{b.description}</p>
+                {(b.description || "").split("\n\n").map((para) => <p key={para}>{para}</p>)}
                 {b.highlights?.length > 0 && (
                   <>
                     <h3 style={{ fontSize: "1.05rem", fontFamily: "var(--font-body)" }}>Inside you'll discover:</h3>

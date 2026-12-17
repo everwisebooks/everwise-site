@@ -24,7 +24,7 @@ const BookTemplate = ({ data }) => {
               <h1>{book.title}</h1>
               <div className="book-row__sub">{book.subtitle}</div>
               {book.tagline && <p className="lead" style={{ color: "var(--navy)", fontWeight: 500 }}>{book.tagline}</p>}
-              <p>{book.description}</p>
+              {(book.description || "").split("\n\n").map((para) => <p key={para}>{para}</p>)}
               <div className="btn-row" style={{ margin: "26px 0" }}>
                 <AmazonButton book={book} label="Buy now on Amazon" location="book-page-top" />
               </div>

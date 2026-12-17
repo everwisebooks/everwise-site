@@ -5,7 +5,7 @@ category: "Decisions"
 tags: ["overthinking", "anxiety", "decision making"]
 excerpt: "Overthinking feels like being careful, but it's often fear in disguise. Here's how to tell the difference and move forward."
 popular: true
-relatedBook: "the-book"
+relatedBook: "the-30-day-distance-plan"
 ---
 
 Overthinking feels responsible. You're being thorough, right? But after the third lap around the same thoughts, you're no longer gathering wisdom. You're just circling.

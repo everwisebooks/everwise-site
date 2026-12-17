@@ -5,7 +5,7 @@ category: "Resilience"
 tags: ["setbacks", "recovery", "self-care"]
 excerpt: "The first three days after a setback matter most. This simple routine helps you steady yourself before you try to fix anything."
 popular: true
-relatedBook: "the-book"
+relatedBook: "the-30-day-distance-plan"
 ---
 
 A job loss. A breakup. Bad news from the doctor. When life knocks you down, the instinct is to fix everything immediately, or to do nothing at all. Neither helps much.

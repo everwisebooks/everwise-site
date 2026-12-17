@@ -1,6 +1,5 @@
 import React, { useState } from "react"
 import { graphql, Link, navigate, useStaticQuery } from "gatsby"
-import NewsletterForm from "./newsletter-form"
 import { categoryPath } from "../lib/slug"
 import { IconSearch } from "./icons"
 import { useBooks } from "../hooks/use-books"
@@ -54,11 +53,6 @@ const BlogSidebar = ({ initialQuery = "" }) => {
             </Link>
           ))}
         </div>
-      </div>
-      <div className="widget widget--navy">
-        <h3>Get the EverWise Letter</h3>
-        <p style={{ fontSize: ".93rem" }}>A practical strategy for life's challenges, once a week.</p>
-        <NewsletterForm source="blog-sidebar" compact buttonLabel="Subscribe" />
       </div>
       {featured && (
         <div className="widget" style={{ textAlign: "center" }}>

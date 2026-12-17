@@ -40,7 +40,6 @@ const Footer = () => {
             <h4>Get in Touch</h4>
             <ul>
               <li><a href={`mailto:${contactEmail}`}>{contactEmail}</a></li>
-              <li><Link to="/#newsletter">Join the newsletter</Link></li>
             </ul>
           </div>
         </div>

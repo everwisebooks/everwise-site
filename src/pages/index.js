@@ -5,7 +5,6 @@ import Seo from "../components/seo"
 import BookCover from "../components/book-cover"
 import BookCard from "../components/book-card"
 import Testimonials from "../components/testimonials"
-import NewsletterSection from "../components/newsletter-section"
 import AmazonButton from "../components/amazon-button"
 import PostCard from "../components/post-card"
 import CtaBand from "../components/cta-band"
@@ -84,7 +83,6 @@ const IndexPage = ({ data }) => {
 
       <Testimonials />
 
-      <NewsletterSection source="home" />
 
       {data.posts.nodes.length > 0 && (
         <section className="section section--white" aria-labelledby="blog-title">

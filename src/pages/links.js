@@ -3,7 +3,6 @@ import { Link, withPrefix } from "gatsby"
 import Seo from "../components/seo"
 import { LogoMark } from "../components/logo"
 import SocialLinks from "../components/social-links"
-import NewsletterForm from "../components/newsletter-form"
 import { useBooks } from "../hooks/use-books"
 import { trackAmazonClick } from "../lib/analytics"
 
@@ -29,11 +28,7 @@ const LinksPage = () => {
           <Link className="link-btn link-btn--gold" to="/books/">
             <span>About the book<small>Description, formats &amp; more</small></span>
           </Link>
-          <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom every week</small></span></Link>
-        </div>
-        <div style={{ textAlign: "left", background: "rgba(255,255,255,.06)", padding: 20, borderRadius: 14 }}>
-          <strong style={{ color: "#fff" }}>Join the EverWise Letter</strong>
-          <NewsletterForm source="instagram-links" compact buttonLabel="Join free" />
+          <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom</small></span></Link>
         </div>
         <div style={{ display: "flex", justifyContent: "center", marginTop: 26 }}><SocialLinks /></div>
       </div>
@@ -43,5 +38,5 @@ const LinksPage = () => {
 export default LinksPage
 
 export const Head = () => (
-  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise book by D.Y. Stone on Amazon, the blog and the newsletter." />
+  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise book by D.Y. Stone on Amazon and the blog." />
 )

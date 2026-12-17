@@ -4,7 +4,6 @@ import Layout from "../components/layout"
 import Seo from "../components/seo"
 import PageHero from "../components/page-hero"
 import CtaBand from "../components/cta-band"
-import NewsletterSection from "../components/newsletter-section"
 import SocialLinks from "../components/social-links"
 
 /**
@@ -47,7 +46,6 @@ const AboutPage = ({ data }) => {
         </div>
       </section>
 
-      <NewsletterSection source="about" />
       <CtaBand />
     </Layout>
   )

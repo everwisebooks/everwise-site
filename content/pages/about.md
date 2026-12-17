@@ -24,4 +24,4 @@ D.Y. writes for busy, thoughtful people who don't need another lecture. They nee
 
 D.Y. noticed that the most helpful advice is rarely the most complicated. It's the simple principle, explained clearly and paired with a practical tool, that makes the difference on a tough day. EverWise was written to put those tools in more hands.
 
-When not writing, D.Y. shares daily reflections with readers on Instagram and answers reader questions through the EverWise newsletter.
+When not writing, D.Y. shares reflections with readers on Instagram.

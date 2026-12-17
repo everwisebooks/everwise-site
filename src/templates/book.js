@@ -6,7 +6,6 @@ import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
 import BookCard from "../components/book-card"
 import PostCard from "../components/post-card"
-import NewsletterSection from "../components/newsletter-section"
 
 const BookTemplate = ({ data }) => {
   const { book, others, posts } = data
@@ -65,7 +64,6 @@ const BookTemplate = ({ data }) => {
         </section>
       )}
 
-      <NewsletterSection source={`book:${book.slug}`} />
     </Layout>
   )
 }

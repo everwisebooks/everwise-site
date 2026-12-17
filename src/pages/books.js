@@ -5,7 +5,6 @@ import Seo from "../components/seo"
 import PageHero from "../components/page-hero"
 import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
-import NewsletterSection from "../components/newsletter-section"
 import { useBooks } from "../hooks/use-books"
 
 const BooksPage = () => {
@@ -46,7 +45,6 @@ const BooksPage = () => {
         </div>
       </section>
 
-      <NewsletterSection source="books" />
     </Layout>
   )
 }

@@ -17,7 +17,7 @@ module.exports = {
     contactEmail: "hello@everwisebooks.com",
     amazonAuthorUrl: "https://www.amazon.com/dp/B0HWH7NW3M",
     social: {
-      instagram: "https://www.instagram.com/everwisebooks",
+      instagram: "https://www.instagram.com/everwise.dy/",
       // Leave empty to hide the icon. Add a full link (https://...) to show it.
       facebook: "",
       x: "",

@@ -393,6 +393,7 @@ label { font-weight: 600; font-size: .92rem; color: var(--navy); display: block;
 /* ---------- Links (link-in-bio) page ---------- */
 .links-page { min-height: 100vh; background: linear-gradient(180deg, var(--navy) 0%, #0d1a2c 100%); padding: 48px 18px 60px; color: #d8e0ea; }
 .links-page__inner { max-width: 480px; margin: 0 auto; text-align: center; }
+.links-page__logo { width: 90px; height: auto; display: block; margin: 0 auto; }
 .links-page h1 { color: #fff; font-size: 1.7rem; margin: 16px 0 6px; }
 .link-stack { display: grid; gap: 12px; margin: 30px 0; }
 .link-btn { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; font-weight: 600; text-align: left; transition: transform .15s; }

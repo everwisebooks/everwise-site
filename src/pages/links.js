@@ -15,7 +15,7 @@ const LinksPage = () => {
   return (
     <main className="links-page">
       <div className="links-page__inner">
-        <LogoMark light className="" title="EverWise" />
+        <LogoMark light className="links-page__logo" title="EverWise" />
         <h1><span style={{ color: "#fff" }}>Ever</span><span style={{ color: "var(--gold)" }}>Wise</span></h1>
         <p>Practical wisdom for life's challenges, by D.Y. Stone</p>
         <div className="link-stack">
@@ -25,9 +25,15 @@ const LinksPage = () => {
               <span>Get “{b.title}” on Amazon<small>{b.subtitle}</small></span>
             </a>
           ))}
-          <Link className="link-btn link-btn--gold" to="/books/">
-            <span>About the book<small>Description, formats &amp; more</small></span>
-          </Link>
+          {available.length > 1 ? (
+            <Link className="link-btn link-btn--gold" to="/books/">
+              <span>Explore all books<small>Every EverWise book in one place</small></span>
+            </Link>
+          ) : available.length === 1 ? (
+            <Link className="link-btn link-btn--gold" to={`/books/${available[0].slug}/`}>
+              <span>About the book<small>Description, formats &amp; more</small></span>
+            </Link>
+          ) : null}
           <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom</small></span></Link>
         </div>
         <div style={{ display: "flex", justifyContent: "center", marginTop: 26 }}><SocialLinks /></div>
@@ -38,5 +44,5 @@ const LinksPage = () => {
 export default LinksPage
 
 export const Head = () => (
-  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise book by D.Y. Stone on Amazon and the blog." />
+  <Seo title="Links" pathname="/links/" description="Quick links to the EverWise books by D.Y. Stone on Amazon and the blog." />
 )

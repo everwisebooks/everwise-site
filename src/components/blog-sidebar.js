@@ -56,13 +56,14 @@ const BlogSidebar = ({ initialQuery = "" }) => {
       {available.length > 0 && (
         <div className="widget" style={{ textAlign: "center" }}>
           <h3>{available.length > 1 ? "The books" : "The book"}</h3>
-          {available.map((b) => (
+          {available.slice(0, 3).map((b) => (
             <div key={b.slug} style={{ marginBottom: 22 }}>
               <div style={{ maxWidth: 130, margin: "0 auto 12px" }}><BookCover book={b} /></div>
               <p style={{ fontSize: ".93rem" }}><strong>{b.title}</strong></p>
               <AmazonButton book={b} size="sm" location="blog-sidebar" block />
             </div>
           ))}
+          {available.length > 3 && <Link className="read-more" to="/books/">See all {available.length} books →</Link>}
         </div>
       )}
     </aside>

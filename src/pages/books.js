@@ -7,6 +7,7 @@ import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
 import PaperbackButton from "../components/paperback-button"
 import { useBooks } from "../hooks/use-books"
+import NewBadge from "../components/new-badge"
 
 const BooksPage = () => {
   const { available } = useBooks()
@@ -22,7 +23,7 @@ const BooksPage = () => {
             <article className="book-row" key={b.slug} id={b.slug}>
               <Link to={`/books/${b.slug}/`} tabIndex={-1} aria-hidden="true"><BookCover book={b} /></Link>
               <div>
-                {b.focus && <span className="eyebrow">{b.focus}</span>}
+                <div>{b.focus && <span className="eyebrow">{b.focus}</span>} <NewBadge book={b} /></div>
                 <h2><Link to={`/books/${b.slug}/`} style={{ color: "inherit", textDecoration: "none" }}>{b.title}</Link></h2>
                 <div className="book-row__sub">{b.subtitle}</div>
                 {(b.description || "").split("\n\n").map((para) => <p key={para}>{para}</p>)}

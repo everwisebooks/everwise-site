@@ -75,7 +75,7 @@ export const query = graphql`
     book: booksJson(slug: { eq: $slug }) {
       slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl paperbackUrl cover formats
     }
-    others: allBooksJson(filter: { slug: { ne: $slug }, status: { eq: "available" } }, sort: { number: ASC }) {
+    others: allBooksJson(filter: { slug: { ne: $slug }, status: { eq: "available" } }, sort: { number: DESC }, limit: 3) {
       nodes { slug number title subtitle focus short amazonUrl cover }
     }
     posts: allMarkdownRemark(

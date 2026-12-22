@@ -3,7 +3,8 @@ import { Link, withPrefix } from "gatsby"
 import Seo from "../components/seo"
 import { LogoMark } from "../components/logo"
 import SocialLinks from "../components/social-links"
-import { useBooks } from "../hooks/use-books"
+import { useBooks, FULL_SIZE_COUNT } from "../hooks/use-books"
+import NewBadge from "../components/new-badge"
 import { trackAmazonClick } from "../lib/analytics"
 import { IconCart } from "../components/icons"
 
@@ -18,6 +19,9 @@ const Chevron = () => (
 const LinksPage = () => {
   const { available } = useBooks()
   const many = available.length > 1
+  // The newest books get big cards; older ones are listed compactly below.
+  const full = available.slice(0, FULL_SIZE_COUNT)
+  const rest = available.slice(FULL_SIZE_COUNT)
   return (
     <main className="lp">
       <div className="lp__inner">
@@ -32,13 +36,14 @@ const LinksPage = () => {
 
         <p className="lp__label">{many ? "The books" : "The book"}</p>
         <div className="lp__books">
-          {available.map((b) => (
+          {full.map((b) => (
             <article className="lp-book" key={b.slug}>
               <div className="lp-book__top">
                 <Link to={`/books/${b.slug}/`} className="lp-book__cover" aria-label={`About ${b.title}`}>
                   <img src={withPrefix(b.cover)} alt={`Cover of ${b.title}`} width="400" height="640" loading="eager" />
                 </Link>
                 <div className="lp-book__info">
+                  <NewBadge book={b} className="lp-book__new" />
                   {b.problem && <p className="lp-book__problem">{b.problem}</p>}
                   <h2 className="lp-book__title"><Link to={`/books/${b.slug}/`}>{b.title}</Link></h2>
                   {b.formats?.length > 0 && <p className="lp-book__formats">{b.formats.join(" · ")}</p>}
@@ -62,6 +67,28 @@ const LinksPage = () => {
             </article>
           ))}
         </div>
+
+        {rest.length > 0 && (
+          <>
+            <p className="lp__label">More books</p>
+            <div className="lp-mini">
+              {rest.map((b) => (
+                <div className="lp-mini__row" key={b.slug}>
+                  <Link to={`/books/${b.slug}/`} className="lp-mini__book">
+                    <img src={withPrefix(b.cover)} alt="" width="40" height="64" loading="lazy" />
+                    <span>{b.title}</span>
+                  </Link>
+                  {b.amazonUrl && (
+                    <a className="lp-mini__buy" href={b.amazonUrl} target="_blank" rel="noopener noreferrer"
+                      onClick={() => trackAmazonClick(b.slug, "links-page-list")} aria-label={`Get ${b.title} on Amazon`}>
+                      Amazon
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          </>
+        )}
 
         <p className="lp__label">More from EverWise</p>
         <nav className="lp-list" aria-label="More links">

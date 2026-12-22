@@ -569,3 +569,26 @@ label { font-weight: 600; font-size: .92rem; color: var(--navy); display: block;
 .lp__foot { text-align: center; font-size: .8rem; color: #8d9bad; }
 .lp__foot .socials { justify-content: center; margin-bottom: 12px; }
 .lp__foot .social-btn { background: rgba(255,255,255,.1); }
+
+/* ---------- Many-books support ---------- */
+.new-badge {
+  display: inline-block; vertical-align: middle; background: var(--navy); color: var(--gold);
+  font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 999px; line-height: 1.4;
+}
+.feature-book__labels { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.feature-book__labels .feature-book__problem { margin-bottom: 0; }
+.quick-pick__chip--more { background: var(--navy); color: #fff; }
+.quick-pick__chip--more:hover { background: var(--gold); color: var(--navy); }
+.more-books { margin-top: 64px; scroll-margin-top: 96px; }
+.more-books__title { text-align: center; font-size: 1.5rem; margin-bottom: 28px; }
+.more-books__item { display: flex; scroll-margin-top: 96px; }
+.more-books__item .book-card { width: 100%; }
+.lp-book__new { margin: 0 6px 8px 0; }
+.lp-mini { background: #fff; border-radius: 16px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 14px 34px rgba(0,0,0,.25); }
+.lp-mini__row { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.lp-mini__row:last-child { border-bottom: 0; }
+.lp-mini__book { flex: 1; display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--navy); font-weight: 600; font-size: .95rem; line-height: 1.25; min-width: 0; }
+.lp-mini__book img { width: 40px; height: auto; border-radius: 2px 4px 4px 2px; box-shadow: 0 4px 10px rgba(19,35,58,.25); flex: none; }
+.lp-mini__buy { flex: none; background: var(--gold); color: var(--navy); font-weight: 600; font-size: .85rem; padding: 8px 14px; border-radius: 10px; text-decoration: none; }
+.lp-mini__buy:hover { background: #e0b24f; color: var(--navy); }

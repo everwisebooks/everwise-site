@@ -9,7 +9,9 @@ import PaperbackButton from "../components/paperback-button"
 import PostCard from "../components/post-card"
 import CtaBand from "../components/cta-band"
 import { LogoMark } from "../components/logo"
-import { useBooks } from "../hooks/use-books"
+import { useBooks, FULL_SIZE_COUNT } from "../hooks/use-books"
+import BookCard from "../components/book-card"
+import NewBadge from "../components/new-badge"
 import { IconCheck } from "../components/icons"
 
 /**
@@ -27,6 +29,9 @@ const IndexPage = ({ data }) => {
   const { available } = useBooks()
   const books = available.filter((b) => b.featured)
   const many = books.length > 1
+  // Newest books get the large layout; older ones move to a compact grid.
+  const full = books.slice(0, FULL_SIZE_COUNT)
+  const rest = books.slice(FULL_SIZE_COUNT)
   return (
     <Layout>
       {/* ---------- Hero ---------- */}
@@ -60,9 +65,10 @@ const IndexPage = ({ data }) => {
           <div className="container">
             <nav className="quick-pick" aria-label="Choose a book by situation">
               <span className="quick-pick__label">I'm looking for help with:</span>
-              {books.map((b) => (
+              {full.map((b) => (
                 <a key={b.slug} className="quick-pick__chip" href={`#${b.slug}`}>{b.focus || b.title}</a>
               ))}
+              {rest.length > 0 && <a className="quick-pick__chip quick-pick__chip--more" href="#more-books">All {books.length} books</a>}
             </nav>
           </div>
         )}
@@ -77,13 +83,16 @@ const IndexPage = ({ data }) => {
             <p>{many ? "Pick the situation that sounds like yours. Every book stands on its own." : "Available in Kindle and paperback."}</p>
           </div>
           <div className="feature-books">
-            {books.map((b) => (
+            {full.map((b) => (
               <article className="feature-book" id={b.slug} key={b.slug}>
                 <Link to={`/books/${b.slug}/`} className="feature-book__cover" tabIndex={-1} aria-hidden="true">
                   <BookCover book={b} />
                 </Link>
                 <div className="feature-book__body">
-                  {b.problem && <p className="feature-book__problem">{b.problem}</p>}
+                  <div className="feature-book__labels">
+                    <NewBadge book={b} />
+                    {b.problem && <p className="feature-book__problem">{b.problem}</p>}
+                  </div>
                   <h3><Link to={`/books/${b.slug}/`}>{b.title}</Link></h3>
                   <p className="feature-book__sub">{b.subtitle}</p>
                   <p>{b.short}</p>
@@ -102,6 +111,18 @@ const IndexPage = ({ data }) => {
               </article>
             ))}
           </div>
+
+          {rest.length > 0 && (
+            <div className="more-books" id="more-books">
+              <h3 className="more-books__title">More EverWise books</h3>
+              <div className="book-grid">
+                {rest.map((b) => <div key={b.slug} id={b.slug} className="more-books__item"><BookCard book={b} /></div>)}
+              </div>
+              <p className="center" style={{ marginTop: 30 }}>
+                <Link className="btn btn--outline" to="/books/">See all {books.length} books</Link>
+              </p>
+            </div>
+          )}
         </div>
       </section>
 

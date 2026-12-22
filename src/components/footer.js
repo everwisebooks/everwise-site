@@ -33,9 +33,10 @@ const Footer = () => {
           <div>
             <h4>The {word}</h4>
             <ul>
-              {available.map((b) => (
+              {available.slice(0, 5).map((b) => (
                 <li key={b.slug}><Link to={`/books/${b.slug}/`}>{b.title}</Link></li>
               ))}
+              {available.length > 5 && <li><Link to="/books/">All books →</Link></li>}
             </ul>
           </div>
           <div>

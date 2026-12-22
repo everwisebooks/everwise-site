@@ -27,7 +27,8 @@
       "Kindle",
       "Paperback"
     ],
-    "featured": true
+    "featured": true,
+    "problem": "Caring for a parent with dementia from hours away?"
   },
   {
     "slug": "phones-out-peace-in",
@@ -50,6 +51,7 @@
       "Kindle",
       "Paperback"
     ],
-    "featured": true
+    "featured": true,
+    "problem": "Tired of nightly fights over your teen's phone?"
   }
 ]

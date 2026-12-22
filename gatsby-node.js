@@ -14,6 +14,7 @@ exports.createSchemaCustomization = ({ actions }) => {
       subtitle: String
       tagline: String
       focus: String
+      problem: String
       short: String
       description: String
       highlights: [String]

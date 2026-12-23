@@ -53,5 +53,29 @@
     ],
     "featured": true,
     "problem": "Tired of nightly fights over your teen's phone?"
+  },
+  {
+    "slug": "healthy-gain-after-the-shot",
+    "number": 3,
+    "status": "available",
+    "asin": "B0HXCZVVWT",
+    "paperbackAsin": "B0HXD9PVFC",
+    "title": "Healthy Gain After the Shot",
+    "subtitle": "A Week-by-Week Pregnancy Plan for Women Coming Off GLP-1 Weight Loss Medicine, With Hunger Tips and Gestational Diabetes Habits",
+    "tagline": "",
+    "focus": "Pregnancy After GLP-1",
+    "short": "A week-by-week pregnancy plan for women coming off GLP-1 weight loss medicine, with hunger tips and gestational diabetes habits.",
+    "description": "",
+    "highlights": [],
+    "idealFor": "",
+    "amazonUrl": "https://www.amazon.com/dp/B0HXCZVVWT",
+    "paperbackUrl": "https://www.amazon.com/dp/B0HXD9PVFC",
+    "cover": "/covers/healthy-gain-after-the-shot.jpg",
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
+    "featured": true,
+    "problem": "Pregnant after coming off a GLP-1 shot?"
   }
 ]

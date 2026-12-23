@@ -212,7 +212,7 @@ export default IndexPage
 export const Head = () => (
   <Seo
     pathname="/"
-    description="EverWise books by D.Y. Stone: clear, step-by-step plans for life's hardest moments, from caring for a parent with dementia from far away to ending nightly phone fights with your teen. Kindle and paperback on Amazon."
+    description="EverWise books by D.Y. Stone: clear, step-by-step plans for life's hardest moments, from caring for a parent with dementia from far away to ending nightly phone fights with your teen and eating well in pregnancy after GLP-1 medicine. Kindle and paperback on Amazon."
     jsonLd={{
       "@context": "https://schema.org",
       "@type": "BookSeries",

@@ -5,7 +5,6 @@ import Seo from "../components/seo"
 import BookCover from "../components/book-cover"
 import BookCard from "../components/book-card"
 import Testimonials from "../components/testimonials"
-import AmazonButton from "../components/amazon-button"
 import PostCard from "../components/post-card"
 import CtaBand from "../components/cta-band"
 import { useBooks } from "../hooks/use-books"
@@ -26,8 +25,7 @@ const IndexPage = ({ data }) => {
               whether you're facing a tough decision, a painful setback, or a difficult conversation.
             </p>
             <div className="btn-row">
-              <Link className="btn btn--gold" to="/books/">Explore the Book</Link>
-              {featured[0] && <AmazonButton book={featured[0]} variant="outline" location="home-hero" />}
+              <Link className="btn btn--gold" to="/books/">Explore the Books</Link>
             </div>
             <div className="hero__trust">
               <span><IconCheck /> Short, practical chapters</span>
@@ -71,7 +69,7 @@ const IndexPage = ({ data }) => {
       <section className="section section--white" aria-labelledby="books-title">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">The Book</span>
+            <span className="eyebrow">The Books</span>
             <h2 id="books-title">Now available on Amazon</h2>
             <p>Available in Kindle and paperback.</p>
           </div>

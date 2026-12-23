@@ -21,7 +21,7 @@ const BlogSidebar = ({ initialQuery = "" }) => {
       }
     }
   `)
-  const featured = available[0]
+  const featured = available[available.length - 1] // newest book
   return (
     <aside className="sidebar" aria-label="Blog sidebar">
       <div className="widget">
@@ -56,7 +56,7 @@ const BlogSidebar = ({ initialQuery = "" }) => {
       </div>
       {featured && (
         <div className="widget" style={{ textAlign: "center" }}>
-          <h3>The book</h3>
+          <h3>New from EverWise</h3>
           <div style={{ maxWidth: 150, margin: "0 auto 16px" }}><BookCover book={featured} /></div>
           <p style={{ fontSize: ".93rem" }}><strong>{featured.title}</strong><br />{featured.subtitle}</p>
           <AmazonButton book={featured} size="sm" location="blog-sidebar" block />

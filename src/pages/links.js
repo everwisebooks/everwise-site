@@ -26,7 +26,7 @@ const LinksPage = () => {
             </a>
           ))}
           <Link className="link-btn link-btn--gold" to="/books/">
-            <span>About the book<small>Description, formats &amp; more</small></span>
+            <span>All books<small>Descriptions, formats &amp; more</small></span>
           </Link>
           <Link className="link-btn" to="/blog/"><span>Read the blog<small>Free practical wisdom</small></span></Link>
         </div>

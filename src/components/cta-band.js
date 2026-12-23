@@ -1,21 +1,15 @@
 import React from "react"
-import { useSiteMetadata } from "../hooks/use-site-metadata"
-import { trackAmazonClick } from "../lib/analytics"
+import { Link } from "gatsby"
 
-const CtaBand = ({ title = "Ready to face life's challenges with wisdom?", text = "Available on Amazon in Kindle and paperback." }) => {
-  const { amazonAuthorUrl } = useSiteMetadata()
-  return (
-    <section className="cta-band">
-      <div className="container cta-band__inner">
-        <div>
-          <h2>{title}</h2>
-          <p>{text}</p>
-        </div>
-        <a className="btn btn--navy" href={amazonAuthorUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackAmazonClick("series", "cta-band")}>
-          Get it on Amazon
-        </a>
+const CtaBand = ({ title = "Ready to face life's challenges with wisdom?", text = "Every EverWise book is available on Amazon in Kindle and paperback." }) => (
+  <section className="cta-band">
+    <div className="container cta-band__inner">
+      <div>
+        <h2>{title}</h2>
+        <p>{text}</p>
       </div>
-    </section>
-  )
-}
+      <Link className="btn btn--navy" to="/books/">See the books</Link>
+    </div>
+  </section>
+)
 export default CtaBand

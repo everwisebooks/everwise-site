@@ -34,7 +34,7 @@ const BlogPostTemplate = ({ data }) => {
               <div>
                 <span className="eyebrow">Go deeper</span>
                 <h3>{book.title}</h3>
-                <p>{book.short}</p>
+                <p>{book.short || book.subtitle}</p>
                 <div className="btn-row">
                   <AmazonButton book={book} size="sm" location={`blog:${post.fields.slug}`} />
                   <Link className="btn btn--outline btn--sm" to={`/books/${book.slug}/`}>About the book</Link>

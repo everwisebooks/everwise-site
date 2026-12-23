@@ -4,6 +4,7 @@ import Layout from "../components/layout"
 import Seo from "../components/seo"
 import BookCover from "../components/book-cover"
 import AmazonButton from "../components/amazon-button"
+import BookFormats from "../components/book-formats"
 import BookCard from "../components/book-card"
 import PostCard from "../components/post-card"
 
@@ -27,7 +28,7 @@ const BookTemplate = ({ data }) => {
               <div className="btn-row" style={{ margin: "26px 0" }}>
                 <AmazonButton book={book} label="Buy now on Amazon" location="book-page-top" />
               </div>
-              {book.formats?.length > 0 && <div className="formats">Available in {book.formats.join(" & ")}</div>}
+              <BookFormats book={book} location="book-page" />
             </div>
           </article>
         </div>
@@ -71,7 +72,7 @@ const BookTemplate = ({ data }) => {
 export const query = graphql`
   query BookPage($slug: String!) {
     book: booksJson(slug: { eq: $slug }) {
-      slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl cover formats
+      slug asin number title subtitle tagline focus short description highlights idealFor amazonUrl cover formats links { format url }
     }
     others: allBooksJson(filter: { slug: { ne: $slug }, status: { eq: "available" } }, sort: { number: ASC }) {
       nodes { slug number title subtitle focus short amazonUrl cover }
@@ -97,7 +98,7 @@ export const Head = ({ data }) => {
     <Seo
       title={b.subtitle ? `${b.title}: ${b.subtitle}` : b.title}
       pathname={`/books/${b.slug}/`}
-      description={`${b.short} By D.Y. Stone. Available on Amazon in ${(b.formats || []).join(" and ")}.`}
+      description={`${b.short || `${b.title}: ${b.subtitle}.`} By D.Y. Stone. Available on Amazon in ${(b.formats || []).join(" and ")}.`}
       type="book"
       jsonLd={{
         "@context": "https://schema.org",

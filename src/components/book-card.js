@@ -11,7 +11,7 @@ const BookCard = ({ book }) => (
     {book.focus && <span className="book-card__num">{book.focus}</span>}
     <h3><Link to={`/books/${book.slug}/`}>{book.title}</Link></h3>
     <div className="book-card__sub">{book.subtitle}</div>
-    <p>{book.short}</p>
+    {book.short && <p>{book.short}</p>}
     <div className="book-card__actions">
       <AmazonButton book={book} size="sm" location="book-card" />
       <Link className="btn btn--outline btn--sm" to={`/books/${book.slug}/`}>Learn more</Link>

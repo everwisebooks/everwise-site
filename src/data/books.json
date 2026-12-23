@@ -28,5 +28,36 @@
       "Paperback"
     ],
     "featured": true
+  },
+  {
+    "slug": "healthy-gain-after-the-shot",
+    "number": 2,
+    "status": "available",
+    "asin": "B0HXCZVVWT",
+    "title": "Healthy Gain After the Shot",
+    "subtitle": "A Week-by-Week Pregnancy Plan for Women Coming Off GLP-1 Weight Loss Medicine, With Hunger Tips and Gestational Diabetes Habits",
+    "tagline": "",
+    "focus": "Pregnancy After GLP-1",
+    "short": "",
+    "description": "",
+    "highlights": [],
+    "idealFor": "",
+    "amazonUrl": "https://www.amazon.com/dp/B0HXCZVVWT",
+    "links": [
+      {
+        "format": "Kindle",
+        "url": "https://www.amazon.com/dp/B0HXCZVVWT"
+      },
+      {
+        "format": "Paperback",
+        "url": "https://www.amazon.com/dp/B0HXD9PVFC"
+      }
+    ],
+    "cover": "/covers/healthy-gain-after-the-shot.jpg",
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
+    "featured": true
   }
 ]

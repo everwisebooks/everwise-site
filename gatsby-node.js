@@ -21,8 +21,13 @@ exports.createSchemaCustomization = ({ actions }) => {
       amazonUrl: String
       cover: String
       formats: [String]
+      links: [BookLink]
       expected: String
       featured: Boolean
+    }
+    type BookLink {
+      format: String
+      url: String
     }
     type TestimonialsJson implements Node {
       quote: String

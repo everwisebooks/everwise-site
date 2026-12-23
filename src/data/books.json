@@ -85,5 +85,37 @@
     ],
     "featured": true,
     "problem": "Pregnant after coming off a GLP-1 shot?"
+  },
+  {
+    "slug": "what-is-that-cry",
+    "number": 4,
+    "status": "available",
+    "asin": "B0HXCDQGT8",
+    "paperbackAsin": "B0HXC2B2WX",
+    "title": "What Is That Cry?",
+    "subtitle": "A Newborn Decoder for First-Time Parents: Tell Hunger from Gas and Normal from Worrying in the First 8 Weeks",
+    "tagline": "It's 2 a.m. The baby is screaming, you're holding them with one arm, and you're scrolling a 400-page baby book with the other.",
+    "focus": "Newborn Care",
+    "short": "A quick-lookup newborn decoder for the first 8 weeks: one scannable page per problem, with What you see, Normal, Try This and Call Now.",
+    "description": "Is it hunger? Gas? Something worrying? Should you call the doctor, or are you overreacting?\n\nWhat Is That Cry? is built for exactly this moment. It's a quick-lookup decoder, not a book to read cover to cover. Every problem gets one scannable page with the same four-part layout: What you see, Normal, Try This, Call Now.\n\nShort on purpose. No fluff. Read it in one evening, bookmark the Quick Start and Chapter 5, and start using it tonight. It also makes a practical baby-shower gift for expecting parents.\n\nThis book is general information, not medical advice. It does not replace your pediatrician.",
+    "highlights": [
+      "A one-page Quick Start to screenshot or stick on the fridge: a 6-step crying check, a temperature check and a Call Now list",
+      "A cry decoder table covering hunger, gas, tired, overstimulated and pain",
+      "Feeding, spit-up and vomit guidance, plus a 24-hour feed and diaper log",
+      "A poop and pee color chart sorted into Normal, Call today and Call now",
+      "A guide to newborn sleep noises, breathing pauses and safe sleep basics",
+      "A master red-flag table (911 / Call Now / Call Tomorrow / Relax) and a fill-in Doctor Call Script Card",
+      "A week-by-week action plan for the first 8 weeks, including split night shifts"
+    ],
+    "idealFor": "First-time parents in the first 8 weeks, and expecting parents getting ready (it makes a practical baby-shower gift).",
+    "amazonUrl": "https://www.amazon.com/dp/B0HXCDQGT8",
+    "paperbackUrl": "https://www.amazon.com/dp/B0HXC2B2WX",
+    "cover": "/covers/what-is-that-cry.jpg",
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
+    "featured": true,
+    "problem": "Is it hunger, gas, or something worrying?"
   }
 ]

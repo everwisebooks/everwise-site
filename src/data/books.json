@@ -117,5 +117,29 @@
     ],
     "featured": true,
     "problem": "Is it hunger, gas, or something worrying?"
+  },
+  {
+    "slug": "apply-less-get-hired",
+    "number": 5,
+    "status": "available",
+    "asin": "B0HYDTM6KC",
+    "paperbackAsin": "B0HYG5SWLQ",
+    "title": "Apply Less, Get Hired",
+    "subtitle": "The Unemployed Graduate's 90-Day Plan for Smarter Applications, Bridge Jobs, Networking, and Moving Out",
+    "tagline": "",
+    "focus": "Graduate Job Search",
+    "short": "A 90-day plan for unemployed graduates: smarter applications, bridge jobs, networking, and moving out.",
+    "description": "",
+    "highlights": [],
+    "idealFor": "",
+    "amazonUrl": "https://www.amazon.com/dp/B0HYDTM6KC",
+    "paperbackUrl": "https://www.amazon.com/dp/B0HYG5SWLQ",
+    "cover": "/covers/apply-less-get-hired.jpg",
+    "formats": [
+      "Kindle",
+      "Paperback"
+    ],
+    "featured": true,
+    "problem": "Graduated, applying everywhere, and still no job?"
   }
 ]
